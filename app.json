@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Foodgram",
+    "slug": "customerFood",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo-1-primary.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.govind.foodgram"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "621d8990-9f08-4d12-bffc-a6f48c52c6e3"
+      }
+    },
+    "owner": "gov_ind",
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
